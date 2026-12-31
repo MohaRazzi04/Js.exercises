@@ -2,9 +2,24 @@
 
 let colors =["Blue","Yellow","Orange","Black"]
 
-console.log(colors[0]);
-console.log(colors[1]);
-console.log(colors[2]);
-console.log(colors[3]);
+// before
+console.log(colors);
+
+console.log("after add element");
+
+colors.push("white");
+
+console.log(colors);
+
+console.log("after remove firs color");
+
+colors.shift("");
+
+console.log(colors);
+
+console.log("after all work");
+console.log(colors);
+
+
 
 
